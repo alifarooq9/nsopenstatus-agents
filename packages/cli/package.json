@@ -1,0 +1,31 @@
+{
+  "name": "nsopenstatus-cli",
+  "version": "0.1.0",
+  "description": "Command line for nsOpenstatus: sign in by code, call its tools, read its pages.",
+  "type": "module",
+  "bin": {
+    "nsopenstatus": "bin.js"
+  },
+  "files": [
+    "bin.js",
+    "client.js",
+    "tools.js",
+    "app.json"
+  ],
+  "homepage": "https://www.nsopenstatus.company",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alifarooq9/nsopenstatus-agents.git",
+    "directory": "packages/cli"
+  },
+  "keywords": [
+    "cli",
+    "uptime monitoring",
+    "status pages",
+    "incidents",
+    "synthetic checks"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}

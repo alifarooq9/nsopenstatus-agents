@@ -1,0 +1,38 @@
+{
+  "name": "nsopenstatus-sdk",
+  "version": "0.1.0",
+  "description": "JavaScript SDK for nsOpenstatus: call its tools over HTTPS.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "tools.js",
+    "tools.d.ts"
+  ],
+  "homepage": "https://www.nsopenstatus.company",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alifarooq9/nsopenstatus-agents.git",
+    "directory": "packages/sdk"
+  },
+  "keywords": [
+    "sdk",
+    "api",
+    "uptime monitoring",
+    "status pages",
+    "incidents",
+    "synthetic checks"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}

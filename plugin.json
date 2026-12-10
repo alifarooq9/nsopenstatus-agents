@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nsopenstatus",
+  "version": "0.1.0",
+  "description": "nsOpenstatus is a test copy of the open-source OpenStatus: uptime monitoring and status pages. Run synthetic checks from several regions, see response times and incidents, get notified, and publish a status page for your users. Its assistant does this for you when you ask in plain words.",
+  "homepage": "https://www.nsopenstatus.company",
+  "repository": "https://github.com/alifarooq9/nsopenstatus-agents",
+  "keywords": [
+    "uptime monitoring",
+    "status pages",
+    "incidents",
+    "synthetic checks"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "developerName": "nsOpenstatus",
+        "supportURL": "/contact",
+        "privacyPolicyURL": "/privacy"
+      }
+    }
+  }
+}

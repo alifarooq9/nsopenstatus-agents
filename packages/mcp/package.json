@@ -1,0 +1,33 @@
+{
+  "name": "nsopenstatus-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for nsOpenstatus, over STDIO: its tools with your own sign-in.",
+  "type": "module",
+  "bin": {
+    "nsopenstatus-mcp": "bin.js"
+  },
+  "files": [
+    "bin.js",
+    "client.js",
+    "tools.js",
+    "app.json"
+  ],
+  "homepage": "https://www.nsopenstatus.company",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alifarooq9/nsopenstatus-agents.git",
+    "directory": "packages/mcp"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "uptime monitoring",
+    "status pages",
+    "incidents",
+    "synthetic checks"
+  ],
+  "mcpName": "company.nsopenstatus/nsopenstatus",
+  "engines": {
+    "node": ">=20"
+  }
+}

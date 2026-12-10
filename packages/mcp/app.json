@@ -1,0 +1,8 @@
+{
+  "name": "nsOpenstatus",
+  "bin": "nsopenstatus-mcp",
+  "store": "nsopenstatus",
+  "baseUrl": "https://www.nsopenstatus.company",
+  "ask": true,
+  "start": "mcp"
+}
